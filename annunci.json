@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T13:32:50.693Z",
+  "aggiornato": "2026-12-01T13:36:07.956Z",
   "admin": [
     "41dd97c1ec2da2f7199529fdc27819edf587edd1188313d2b20dd45118e402e3"
   ],
@@ -9,10 +9,7 @@
       "tipo": "partner",
       "attivo": true,
       "posti": [
-        "oggi",
-        "fisico",
-        "fine-allenamento",
-        "risultati"
+        "oggi"
       ],
       "etichetta": "Partner di Hitframe",
       "nome": "Vado La Mola Shooting Range",
@@ -34,20 +31,6 @@
       "link": "https://www.instagram.com/revint.italia.official/",
       "logo": "annunci/revint.png",
       "sfondoLogo": "nessuno"
-    },
-    {
-      "id": "partner-mx4qiabr",
-      "tipo": "partner",
-      "attivo": true,
-      "posti": [
-        "risultati"
-      ],
-      "etichetta": "Partner di Hitframe",
-      "nome": "WeddArt Studio",
-      "messaggio": "",
-      "link": "https://www.instagram.com/studioweddart?evlk=MXBxZTFudzZsNGFm",
-      "sfondoLogo": "tondo",
-      "logo": "https://raw.githubusercontent.com/hitframe/annunci/main/loghi/partner-mx4qiabr-mx4qlkzv.png"
     }
   ]
 }
